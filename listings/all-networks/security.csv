@@ -1,4 +1,6 @@
 slug,provider,offer,actionButtons,tag,description,planType,planName,price,trial,starred,toolType,deliveryType,executionEnvironment,coverage,compliance
+bluethroat-labs-adversarial-security-review,,!offer:bluethroat-labs-adversarial-security-review,,,,,,,,,,,,,
+bluethroat-labs-internal-ai-security-systems,,!offer:bluethroat-labs-internal-ai-security-systems,,,,,,,,,,,,,
 borg-security,,!offer:borg-security,,,,,,,,,,,,,
 certik,,!offer:certik,,,,,,,,,,,,,
 coinspect-blockchain-protocol-audit,,!offer:coinspect-blockchain-protocol-audit,,,,,,,,,,,,,
